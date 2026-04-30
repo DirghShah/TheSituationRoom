@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Geometric rangoli-inspired tile -->
+  <g fill="none" stroke="#C9A227" stroke-width="0.5" opacity="0.6">
+    <!-- Outer diamond -->
+    <polygon points="60,4 116,60 60,116 4,60" />
+    <!-- Inner diamond -->
+    <polygon points="60,20 100,60 60,100 20,60" />
+    <!-- Cross lines -->
+    <line x1="60" y1="4" x2="60" y2="116" />
+    <line x1="4" y1="60" x2="116" y2="60" />
+    <!-- Diagonal lines -->
+    <line x1="4" y1="60" x2="60" y2="4" />
+    <line x1="60" y1="4" x2="116" y2="60" />
+    <line x1="116" y1="60" x2="60" y2="116" />
+    <line x1="60" y1="116" x2="4" y2="60" />
+    <!-- Corner petals -->
+    <path d="M60,4 Q80,20 100,20 Q80,40 60,20 Z" />
+    <path d="M116,60 Q100,80 100,100 Q80,80 100,60 Z" />
+    <path d="M60,116 Q40,100 20,100 Q40,80 60,100 Z" />
+    <path d="M4,60 Q20,40 20,20 Q40,40 20,60 Z" />
+    <!-- Center flower -->
+    <circle cx="60" cy="60" r="8" />
+    <circle cx="60" cy="60" r="4" />
+    <path d="M60,52 Q64,56 60,60 Q56,56 60,52 Z" />
+    <path d="M68,60 Q64,64 60,60 Q64,56 68,60 Z" />
+    <path d="M60,68 Q56,64 60,60 Q64,64 60,68 Z" />
+    <path d="M52,60 Q56,56 60,60 Q56,64 52,60 Z" />
+  </g>
+</svg>

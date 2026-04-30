@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #080C18;
+  --surface: #0E1428;
+  --surface-2: #131A35;
+  --gold: #C9A227;
+  --amber: #F5A623;
+  --green: #00D4AA;
+  --red: #FF3B3B;
+  --text: #F0EDE8;
+  --text-muted: #8B8FA8;
+  --border: rgba(201, 162, 39, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrolling ticker */
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 40s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+/* Glow effects */
+.gold-glow {
+  box-shadow: 0 0 30px rgba(201, 162, 39, 0.15);
+}
+
+.green-glow {
+  box-shadow: 0 0 20px rgba(0, 212, 170, 0.2);
+}
+
+/* Number shimmer on counter */
+@keyframes count-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Subtle pulse for live indicator */
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.live-dot {
+  animation: live-pulse 1.5s ease-in-out infinite;
+}
+
+/* Rangoli background pattern */
+.rangoli-bg {
+  background-image: url('/patterns/rangoli.svg');
+  background-repeat: repeat;
+  background-size: 120px 120px;
+  opacity: 0.04;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Market board row flash */
+@keyframes flash-green {
+  0%, 100% { background-color: transparent; }
+  50% { background-color: rgba(0, 212, 170, 0.08); }
+}
+
+@keyframes flash-red {
+  0%, 100% { background-color: transparent; }
+  50% { background-color: rgba(255, 59, 59, 0.08); }
+}
+
+/* Gold gradient text */
+.gold-text {
+  background: linear-gradient(135deg, #C9A227 0%, #F5A623 50%, #C9A227 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section divider - gold geometric border */
+.section-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%);
+  opacity: 0.4;
+}
+
+/* Card glassmorphism */
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
